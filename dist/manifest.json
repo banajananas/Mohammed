@@ -1,0 +1,30 @@
+{
+  "name": "CodeQuest - منصة التعلم التفاعلي",
+  "short_name": "CodeQuest",
+  "description": "تطبيق CodeQuest للاختبارات التفاعلية وتعلم البرمجة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e293b",
+  "theme_color": "#1e293b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/generated-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/generated-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "ar",
+  "dir": "rtl",
+  "scope": "/",
+  "categories": ["education", "productivity"],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "daily-1",
+    "type": "daily",
+    "titleAr": "التحدي اليومي: سرعة التفكير",
+    "titleEn": "Daily Challenge: Quick Thinking",
+    "descriptionAr": "أجب على 5 أسئلة في أقل من 3 دقائق",
+    "descriptionEn": "Answer 5 questions in under 3 minutes",
+    "points": 50,
+    "quizId": "quiz-1",
+    "timeLimit": 180,
+    "date": "2025-11-15"
+  },
+  {
+    "id": "weekly-1",
+    "type": "weekly",
+    "titleAr": "التحدي الأسبوعي: خبير البرمجة",
+    "titleEn": "Weekly Challenge: Programming Expert",
+    "descriptionAr": "أكمل 3 اختبارات بنسبة نجاح 80% أو أكثر",
+    "descriptionEn": "Complete 3 quizzes with 80% or higher success rate",
+    "points": 200,
+    "requirement": {
+      "quizzesCount": 3,
+      "minSuccessRate": 80
+    },
+    "startDate": "2025-11-11",
+    "endDate": "2025-11-17"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "first-quiz",
+    "nameAr": "أول اختبار",
+    "nameEn": "First Quiz",
+    "descriptionAr": "أكمل أول اختبار لك",
+    "descriptionEn": "Complete your first quiz",
+    "icon": "🎯",
+    "points": 10,
+    "condition": { "type": "quizCount", "value": 1 }
+  },
+  {
+    "id": "perfect-score",
+    "nameAr": "نتيجة مثالية",
+    "nameEn": "Perfect Score",
+    "descriptionAr": "احصل على 100% في اختبار",
+    "descriptionEn": "Score 100% in a quiz",
+    "icon": "⭐",
+    "points": 50,
+    "condition": { "type": "perfectScore", "value": 100 }
+  },
+  {
+    "id": "streak-7",
+    "nameAr": "سيد التواصل",
+    "nameEn": "Streak Master",
+    "descriptionAr": "أكمل اختبارات لمدة 7 أيام متتالية",
+    "descriptionEn": "Complete quizzes for 7 consecutive days",
+    "icon": "🔥",
+    "points": 100,
+    "condition": { "type": "streak", "value": 7 }
+  },
+  {
+    "id": "quiz-master",
+    "nameAr": "خبير الاختبارات",
+    "nameEn": "Quiz Master",
+    "descriptionAr": "أكمل 50 اختباراً",
+    "descriptionEn": "Complete 50 quizzes",
+    "icon": "👑",
+    "points": 200,
+    "condition": { "type": "quizCount", "value": 50 }
+  },
+  {
+    "id": "speed-runner",
+    "nameAr": "عداء السرعة",
+    "nameEn": "Speed Runner",
+    "descriptionAr": "أكمل اختباراً في أقل من 5 دقائق",
+    "descriptionEn": "Complete a quiz under 5 minutes",
+    "icon": "⚡",
+    "points": 75,
+    "condition": { "type": "completionTime", "value": 300 }
+  },
+  {
+    "id": "night-owl",
+    "nameAr": "بومة الليل",
+    "nameEn": "Night Owl",
+    "descriptionAr": "أكمل اختباراً بعد منتصف الليل",
+    "descriptionEn": "Complete a quiz after midnight",
+    "icon": "🦉",
+    "points": 25,
+    "condition": { "type": "timeOfDay", "value": "night" }
+  },
+  {
+    "id": "early-bird",
+    "nameAr": "الطائر المبكر",
+    "nameEn": "Early Bird",
+    "descriptionAr": "أكمل اختباراً قبل الساعة 6 صباحاً",
+    "descriptionEn": "Complete a quiz before 6 AM",
+    "icon": "🌅",
+    "points": 25,
+    "condition": { "type": "timeOfDay", "value": "earlyMorning" }
+  }
+]
